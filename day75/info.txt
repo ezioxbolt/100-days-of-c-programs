@@ -1,0 +1,1 @@
+cd "c:\Users\adhya\OneDrive\Desktop\100 days of c programs\day76\" ; if ($?) { gcc problem1.c -o problem1 } ; if ($?) { .\problem1 }
